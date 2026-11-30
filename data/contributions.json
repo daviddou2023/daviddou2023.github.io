@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T15:53:12.335Z",
+  "generatedAt": "2026-11-30T08:22:35.451Z",
   "years": {
     "2026": {
       "days": {
@@ -17,6 +17,7 @@
         "2026-11-09": 3,
         "2026-10-20": 3,
         "2026-11-01": 2,
+        "2026-11-30": 1,
         "2026-11-14": 1,
         "2026-11-17": 1,
         "2026-11-22": 1,
@@ -26,8 +27,15 @@
       },
       "entries": [
         {
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "submittedAt": "",
+          "title": "后端开发中期复盘-261126-261130",
+          "excerpt": "1. SSE 流式输出：不要用 Codex 生成，去 FastAPI 官方文档看 `StreamingResponse` 怎么用。自己先写一个“每隔 1 秒输出一个数字”的 Demo 跑通，再把 Redis 的消息流接进去。",
+          "url": "articals/article-2bc3e457d2.html"
+        },
+        {
+          "date": "2026-11-23",
+          "submittedAt": "2026-11-23T23:53:49+08:00",
           "title": "第5-6周-Redis + Celery 异步任务 + 幂等",
           "excerpt": "项目主线：把耗时 Agent 任务从同步 HTTP 中剥离，丢进 Celery，用 Redis 做幂等和状态缓存。",
           "url": "articals/article-e9621d9555.html"
