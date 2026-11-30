@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:31:36.867Z",
+  "generatedAt": "2026-11-30T16:40:16.862Z",
   "years": {
     "2026": {
       "days": {
@@ -23,267 +23,313 @@
         "2026-11-22": 1,
         "2026-11-23": 1,
         "2026-10-25": 1,
-        "2026-10-31": 1
+        "2026-10-31": 1,
+        "2026-12-01": 1
       },
       "entries": [
+        {
+          "date": "2026-12-01",
+          "submittedAt": "2026-12-01T00:32:00+08:00",
+          "title": "向内求与向外求-20261118",
+          "excerpt": "第一次听到向外求是在杨天真的播客里，她提到了她开始修行的其中一个转变是由向外求转变为向内求。也是由于这个契机引发了我的思考。",
+          "url": "notes.html?note=%E5%90%91%E5%86%85%E6%B1%82%E4%B8%8E%E5%90%91%E5%A4%96%E6%B1%82-20261118.md",
+          "type": "note"
+        },
         {
           "date": "2026-11-30",
           "submittedAt": "2026-11-30T16:23:27+08:00",
           "title": "后端开发中期复盘-261126-261130",
           "excerpt": "1. SSE 流式输出：不要用 Codex 生成，去 FastAPI 官方文档看 `StreamingResponse` 怎么用。自己先写一个“每隔 1 秒输出一个数字”的 Demo 跑通，再把 Redis 的消息流接进去。",
-          "url": "articals/article-2bc3e457d2.html"
+          "url": "articals/article-2bc3e457d2.html",
+          "type": "article"
         },
         {
           "date": "2026-11-23",
           "submittedAt": "2026-11-23T23:53:49+08:00",
           "title": "第5-6周-Redis + Celery 异步任务 + 幂等",
           "excerpt": "项目主线：把耗时 Agent 任务从同步 HTTP 中剥离，丢进 Celery，用 Redis 做幂等和状态缓存。",
-          "url": "articals/article-e9621d9555.html"
+          "url": "articals/article-e9621d9555.html",
+          "type": "article"
         },
         {
           "date": "2026-11-22",
           "submittedAt": "2026-11-22T20:20:49+08:00",
           "title": "第3-4周-数据库与 SQLAlchemy 异步 ORM-第二章到第六章-261117-261122",
           "excerpt": "安装 MySQL8.0.34 https://www.datacamp.com/zh/tutorial/how-to-install-mysql",
-          "url": "articals/article-a8c7998ebf.html"
+          "url": "articals/article-a8c7998ebf.html",
+          "type": "article"
         },
         {
           "date": "2026-11-17",
           "submittedAt": "2026-11-17T22:53:59+08:00",
           "title": "第3-4周-数据库与 SQLAlchemy 异步 ORM-第一章数据库和SQL基础-261114-261117",
           "excerpt": "> 理解数据怎样从内存进入数据库、怎样安全地读写，以及 ORM 如何影响实际 SQL 查询",
-          "url": "articals/article-9b4ade198d.html"
+          "url": "articals/article-9b4ade198d.html",
+          "type": "article"
         },
         {
           "date": "2026-11-14",
           "submittedAt": "2026-11-14T20:51:30+08:00",
           "title": "第1-2周-FastAPI 核心 + HTTP 协议基础（261110-261113）",
           "excerpt": "项目主线：用 FastAPI 重写原有 Flask 的 Web 层，跑通一个最小可用的 Agent 任务提交与查询接口。",
-          "url": "articals/article-61cf92b4e4.html"
+          "url": "articals/article-61cf92b4e4.html",
+          "type": "article"
         },
         {
           "date": "2026-11-09",
           "submittedAt": "2026-11-09T21:59:10+08:00",
           "title": "StreamingLLM与attention sinks（261109）",
           "excerpt": "---",
-          "url": "articals/article-005c2eef99.html"
+          "url": "articals/article-005c2eef99.html",
+          "type": "article"
         },
         {
           "date": "2026-11-09",
           "submittedAt": "2026-11-09T21:59:10+08:00",
           "title": "三明治防御（261109）",
           "excerpt": "在LLM的应用开发中，常见的安全问题是提示词注入攻击（prompt injection）。三明治防御（sandwich defense）不仅是目前成本最低的防御手段，更是一种利用 结构化提示词来重塑模型认知的技巧。",
-          "url": "articals/article-c58feb273c.html"
+          "url": "articals/article-c58feb273c.html",
+          "type": "article"
         },
         {
           "date": "2026-11-09",
           "submittedAt": "2026-11-09T11:36:27+08:00",
           "title": "越狱攻击-Jailbreak（261109）",
           "excerpt": "越狱攻击指的是通过篡改用户提示（prompt），比如添加误导性前缀、角色扮演、上下文污染等方式，绕过模型的安全对齐机制、输入/输出风控系统，诱导模型执行禁止操作或者生成违禁内容。",
-          "url": "articals/article-cad31a6a46.html"
+          "url": "articals/article-cad31a6a46.html",
+          "type": "article"
         },
         {
           "date": "2026-11-03",
           "submittedAt": "2026-11-03T19:42:22+08:00",
           "title": "BM25检索（261103）",
           "excerpt": "定义：Best Matching 25， BM25是一种用来评估文档与查询之间相关性的排名算法，基于[TF-IDF](https://zhida.zhihu.com/search?content_id=246932635&content_type=Article&match_order=1&q=TF-IDF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3OTM4NzAzMjIsInEiOiJURi1JREYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDY5MzI2MzUsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.nW2bJLrRW7L4UpoB5SeOdC4pghTK5CcPZuCnSrkTylg&zhida_source=entity)进行改进，常应用于信息检索领域。它的原理十分简单：将输入的句子sentence进行分词，然后分别计算句子中每个词word与文档doc的相关度，然后进行加权求和。得到句子与文档的相关度评分。评分公式如下：",
-          "url": "articals/article-a13957b699.html"
+          "url": "articals/article-a13957b699.html",
+          "type": "article"
         },
         {
           "date": "2026-11-02",
           "submittedAt": "2026-11-02T17:21:30+08:00",
           "title": "deep Research（261027）",
           "excerpt": "尽管LLMs在通用任务中表现卓越，但是其知识受限于**训练时的静态参数记忆，** 难以应对动态或者专业领域任务。",
-          "url": "articals/article-bf07542214.html"
+          "url": "articals/article-bf07542214.html",
+          "type": "article"
         },
         {
           "date": "2026-11-02",
           "submittedAt": "2026-11-02T17:21:30+08:00",
           "title": "从Transformer到LLM的思考（261102）",
           "excerpt": "曾几何时，我脑海中有了这样一个认知“Transformer模型是LLM的基础”，但是奇怪的是，我似乎并不知道这个认知从何而来，恰又读到了rubber duck的思考方法，借此机会进行梳理。",
-          "url": "articals/article-2e90df2780.html"
+          "url": "articals/article-2e90df2780.html",
+          "type": "article"
         },
         {
           "date": "2026-11-01",
           "submittedAt": "2026-11-01T22:14:39+08:00",
           "title": "从Transformer和Attention机制到LLM（261101）",
           "excerpt": "自从Transformer架构横空出世，到LLM蓬勃发展，我们意识到Transformer是LLM得以发展的驱动力之一，那么Transformer是如何为LLM奠定基础的，从Transformer最初用于文本翻译到后来用于大模型文本生成，这其中又有怎样的不同？本文将从输入文本到下一个 Token，解析LLM生成文本的全流程，以及这其中涉及的Transformer架构。",
-          "url": "articals/article-fab9063b3f.html"
+          "url": "articals/article-fab9063b3f.html",
+          "type": "article"
         },
         {
           "date": "2026-11-01",
           "submittedAt": "2026-11-01T22:14:39+08:00",
           "title": "缓存命中（261025）",
           "excerpt": "> 调用大模型API的返回值里面疆场会出现 cache_read_input_tokens 这类字段。这其中藏着一条捷径，既能够成倍降低延迟，又能显著节省成本，这条捷径就是缓存命中",
-          "url": "articals/article-73e6ae28fb.html"
+          "url": "articals/article-73e6ae28fb.html",
+          "type": "article"
         },
         {
           "date": "2026-10-31",
           "submittedAt": "2026-11-01T22:14:39+08:00",
           "title": "缓存命中（261025）",
           "excerpt": "> 调用大模型API的返回值里面疆场会出现 cache_read_input_tokens 这类字段。这其中藏着一条捷径，既能够成倍降低延迟，又能显著节省成本，这条捷径就是缓存命中",
-          "url": "articals/article-73e6ae28fb.html"
+          "url": "articals/article-73e6ae28fb.html",
+          "type": "article"
         },
         {
           "date": "2026-10-30",
           "submittedAt": "2026-10-30T15:25:43+08:00",
           "title": "SDD规范开发（261030）",
           "excerpt": "Specification-Driven Development（规范驱动开发） 是一种[软件开发方法](https://zhida.zhihu.com/search?content_id=266441104&content_type=Article&match_order=1&q=%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%B9%E6%B3%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3OTM1MTcwNjgsInEiOiLova_ku7blvIDlj5Hmlrnms5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjY0NDExMDQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.ycPJvcZwjGLFPGeagPuz5nercqJSW63oPw2TudhFKR8&zhida_source=entity)，它强调在编写任何实际代码之前，必须首先编写一份详尽、精确、可执行的规范。这份规范是开发过程的唯一权威来源和主要驱动力。",
-          "url": "articals/article-4e2616643b.html"
+          "url": "articals/article-4e2616643b.html",
+          "type": "article"
         },
         {
           "date": "2026-10-29",
           "submittedAt": "2026-10-29T17:28:16+08:00",
           "title": "JEV（261029）",
           "excerpt": "在通用大模型盛行的今天，很多时候一些对延迟和响应速度极度敏感的任务大模型是无法胜任的，和llm无法避免概率模型本质造成的幻觉一样，大模型逐字做自回归生成的本质摆在那里，延迟很难压缩到极致。",
-          "url": "articals/article-d6b0cdeb17.html"
+          "url": "articals/article-d6b0cdeb17.html",
+          "type": "article"
         },
         {
           "date": "2026-10-27",
           "submittedAt": "2026-11-02T17:21:30+08:00",
           "title": "deep Research（261027）",
           "excerpt": "尽管LLMs在通用任务中表现卓越，但是其知识受限于**训练时的静态参数记忆，** 难以应对动态或者专业领域任务。",
-          "url": "articals/article-bf07542214.html"
+          "url": "articals/article-bf07542214.html",
+          "type": "article"
         },
         {
           "date": "2026-10-27",
           "submittedAt": "2026-10-27T17:07:08+08:00",
           "title": "Deferred MCP Tools（261027）",
           "excerpt": "Deferred MCP Tools（延迟加载的 MCP 工具）是一种将工具可见性与可调用性分离的上下文管理策略：模型默认只看到工具名或极简描述，完整 Schema 仅在任务需要时通过搜索或发现流程动态注入。它的核心价值不在于单纯节省 Token，而在于让 Agent 在连接数百甚至上千个工具时，不会因为上下文被无关定义塞满而丧失判断力。",
-          "url": "articals/article-e75ac02a5e.html"
+          "url": "articals/article-e75ac02a5e.html",
+          "type": "article"
         },
         {
           "date": "2026-10-26",
           "submittedAt": "2026-10-26T10:22:34+08:00",
           "title": "cross-encoder（261026）",
           "excerpt": "交叉编码器（Cross-encoder）是一种神经网络架构，用于将查询-文档对一起处理以计算相关性评分。与传统嵌入模型（Bi-encoder）分开处理查询和文档不同，交叉编码器允许两个序列中的所有token之间进行充分的自注意力交互，从而直接输出相关性评分。",
-          "url": "articals/article-a2d0ccc46e.html"
+          "url": "articals/article-a2d0ccc46e.html",
+          "type": "article"
         },
         {
           "date": "2026-10-25",
           "submittedAt": "2026-11-01T22:14:39+08:00",
           "title": "缓存命中（261025）",
           "excerpt": "> 调用大模型API的返回值里面疆场会出现 cache_read_input_tokens 这类字段。这其中藏着一条捷径，既能够成倍降低延迟，又能显著节省成本，这条捷径就是缓存命中",
-          "url": "articals/article-73e6ae28fb.html"
+          "url": "articals/article-73e6ae28fb.html",
+          "type": "article"
         },
         {
           "date": "2026-10-23",
           "submittedAt": "2026-10-23T18:36:06+08:00",
           "title": "interleaved thinking（261023）",
           "excerpt": "对于一个复杂的编程任务，模型在第一步通过思维链决定了代码架构，并调用了read_file工具。如果我们在第二轮对话中把这个思维链丢弃了，模型就像失忆了一样，它只看到了自己发出的read_file命令，却忘了之前为什么要这么做，以及原本计划下一步做什么。结果就是模型只能被迫重新推理，甚至做出与上一步逻辑相悖的决策。",
-          "url": "articals/article-e4202434af.html"
+          "url": "articals/article-e4202434af.html",
+          "type": "article"
         },
         {
           "date": "2026-10-23",
           "submittedAt": "2026-10-23T15:14:32+08:00",
           "title": "DNS查询与服务器（261023）",
           "excerpt": "DNS解析是互联网访问的第一步，无论是使用笔记本浏览器访问网络还是打开手机APP的时候，访问网络资源的第一步必然要经过DNS解析流程。",
-          "url": "articals/article-f68c07f064.html"
+          "url": "articals/article-f68c07f064.html",
+          "type": "article"
         },
         {
           "date": "2026-10-21",
           "submittedAt": "2026-10-21T20:57:44+08:00",
           "title": "Anthropic：How we built our multi-agent research system（2610）",
           "excerpt": "本文中所涉及到的agent指的是在一个代码循环（while(){ }）中自主选择和使用工具（Tools）的大语言模型。",
-          "url": "articals/article-2986a612a3.html"
+          "url": "articals/article-2986a612a3.html",
+          "type": "article"
         },
         {
           "date": "2026-10-20",
           "submittedAt": "2026-10-20T21:05:19+08:00",
           "title": "✅️Kafka与RabbitMQ队列（261020）",
           "excerpt": "kafka是一个分布式、高吞吐量、高扩展性的消息队列系统。主要应用在日志收集系统和消息系统，相信大家之前也听说过其他的消息队列中间件，比如RabbitMQ、AcitveMQ，其实kafka就是这么一个东西，也可以叫做KafkaMQ。总之，Kafka比其他消息队列要好一点，优点也比较多，稳定性和效率都比较高。",
-          "url": "articals/article-3c71e48551.html"
+          "url": "articals/article-3c71e48551.html",
+          "type": "article"
         },
         {
           "date": "2026-10-20",
           "submittedAt": "2026-10-20T21:05:19+08:00",
           "title": "✅️块存储和对象存储（261020）",
           "excerpt": "买服务器时，会看到两种存储选项：一种是服务器自带的块存储——系统盘和数据盘，另一种是单独购买的对象存储（阿里云的叫OSS,AWS的叫S3，腾讯云的叫COS）。块存储和对象存储都能存储数据，但是底层原理完全不同，适用的场景也完全不同。",
-          "url": "articals/article-08a1c177ac.html"
+          "url": "articals/article-08a1c177ac.html",
+          "type": "article"
         },
         {
           "date": "2026-10-20",
           "submittedAt": "2026-10-20T21:05:19+08:00",
           "title": "✅️模型调用令牌桶限流策略（261010）",
           "excerpt": "在调用LLM API时候，服务提供方会设置请求频率限制，以防止资源滥用。若未妥善处理限流策略，可能导致请求被拒绝或者IP被临时封禁。",
-          "url": "articals/article-0fafe54bec.html"
+          "url": "articals/article-0fafe54bec.html",
+          "type": "article"
         },
         {
           "date": "2026-10-19",
           "submittedAt": "2026-10-19T20:20:40+08:00",
           "title": "图解网络与通信（261019）",
           "excerpt": "---",
-          "url": "articals/article-5829a7d9b8.html"
+          "url": "articals/article-5829a7d9b8.html",
+          "type": "article"
         },
         {
           "date": "2026-10-19",
           "submittedAt": "2026-10-19T12:14:37+08:00",
           "title": "Pi Agent理论篇（260829-260909）",
           "excerpt": "---",
-          "url": "articals/article-e091a17d91.html"
+          "url": "articals/article-e091a17d91.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T23:41:19+08:00",
           "title": "网络与通信（261015）",
           "excerpt": "自从1991年诞生以来，HTTP（超文本传输协议）便成为了互联网的通用语言。作为一种无状态，基于“请求-响应”模式的应用层协议，它构筑了现代WEB通信的基石。",
-          "url": "articals/article-2f80f6d3a2.html"
+          "url": "articals/article-2f80f6d3a2.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T10:19:52+08:00",
           "title": "二、AI Agents Engineering（260817）",
           "excerpt": "这些复杂的任务通常需要获取LLM知识库之外的外部工具和信息。",
-          "url": "articals/article-30752cf4c5.html"
+          "url": "articals/article-30752cf4c5.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T10:19:52+08:00",
           "title": "三、Context Engineering（260818）",
           "excerpt": "---",
-          "url": "articals/article-0235daef54.html"
+          "url": "articals/article-0235daef54.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T10:19:52+08:00",
           "title": "✅️四、Harness Engineering（260821-0823）",
           "excerpt": "---",
-          "url": "articals/article-e5279e9b4e.html"
+          "url": "articals/article-e5279e9b4e.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T09:55:06+08:00",
           "title": "Prompt Engineering（260815）",
           "excerpt": "用于和模型交互的提示词不会包含任何例子或者演示。Instruction tuning被用来改进zero-shot learning，RLHF（基于人类反馈的强化学习）被用来扩展Instruction tuning，其中模型与人类偏好一致。",
-          "url": "articals/article-5df0f1f665.html"
+          "url": "articals/article-5df0f1f665.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T09:16:15+08:00",
           "title": "This is AGI: Sequoia AI Ascent 2026 Keynote（20260725）",
           "excerpt": "第一个故事：rewired value",
-          "url": "articals/article-0195f32262.html"
+          "url": "articals/article-0195f32262.html",
+          "type": "article"
         },
         {
           "date": "2026-10-18",
           "submittedAt": "2026-10-18T09:16:15+08:00",
           "title": "爬虫之懒加载（20260722）",
           "excerpt": "懒加载也叫延迟加载，指的是在长网页中延迟加载图像，是一种优化网页性能的方式。和预加载相反，在用户滚动到它们之前，可视区域外的图像不会提前加载。某种情况下可以帮助减少服务器负载，经常使用在图片较多，页面很长的电商网站场景中",
-          "url": "articals/article-31388e7788.html"
+          "url": "articals/article-31388e7788.html",
+          "type": "article"
         },
         {
           "date": "2026-10-17",
           "submittedAt": "2026-10-18T09:16:15+08:00",
           "title": "AI Agent的架构选型：MCP和Skills的核心区别及应用场景分析（260730）",
           "excerpt": "API 是供开发人员使用的接口，而 MCP 是供 LLM 使用的 API 的接口/包装器",
-          "url": "articals/article-ff61bdf19c.html"
+          "url": "articals/article-ff61bdf19c.html",
+          "type": "article"
         },
         {
           "date": "2026-10-17",
           "submittedAt": "2026-10-18T09:16:15+08:00",
           "title": "KV cache（261013）",
           "excerpt": "在 LLM的推理过程中，KV Cache是决定吞吐量和时延的核心机制之一。",
-          "url": "articals/article.html"
+          "url": "articals/article.html",
+          "type": "article"
         }
       ]
     }

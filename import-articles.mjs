@@ -88,6 +88,7 @@ blog = blog.replace(sectionPattern, `$1\n${rows}\n$2`);
 writeFileSync(blogPath, blog, 'utf8');
 mkdirSync(join(root, 'data'), { recursive: true });
 writeFileSync(manifestPath, JSON.stringify({ articles: currentHashes }, null, 2), 'utf8');
+execFileSync(process.execPath, [join(root, 'scripts', 'build-notes.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [join(root, 'scripts', 'build-contributions.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [join(root, 'scripts', 'build-search-index.mjs')], { stdio: 'inherit' });
 

@@ -97,14 +97,15 @@ highlightFromUrl();
 if (new URLSearchParams(location.search).has('note')) {
   const file = new URLSearchParams(location.search).get('note');
   let section = document.querySelector('.notes-reader');
+  const notesListing = document.querySelector('.notes-list, .empty-notes');
   if (!section) {
     section = document.createElement('section');
     section.className = 'container notes-reader article-page';
     section.innerHTML = '<div class="article-top"><a href="notes.html">返回随笔</a><span>随笔</span></div><h1></h1><div id="note-content" class="prose"></div>';
-    document.querySelector('.empty-notes')?.before(section);
+    notesListing?.before(section);
   }
   if (section) {
-    document.querySelector('.empty-notes')?.setAttribute('hidden', '');
+    notesListing?.setAttribute('hidden', '');
     const markedScript = document.createElement('script');
     markedScript.src = 'https://cdn.jsdelivr.net/npm/marked/marked.min.js';
     markedScript.onload = () => fetch(`notes-content/${encodeURIComponent(file)}`).then((response) => response.ok ? response.text() : Promise.reject()).then((markdown) => {
