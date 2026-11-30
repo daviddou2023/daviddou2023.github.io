@@ -106,14 +106,38 @@ if (new URLSearchParams(location.search).has('note')) {
   }
   if (section) {
     notesListing?.setAttribute('hidden', '');
+    const content = section.querySelector('#note-content');
+    const renderFallback = (markdown) => {
+      const escapeHtml = (value) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+      const body = markdown.replace(/^#.*\r?\n/, '').trim();
+      content.innerHTML = body.split(/\r?\n\s*\r?\n/).filter(Boolean).map((block) => {
+        const heading = block.match(/^(#{2,6})\s+(.+)$/);
+        if (heading) return `<h${heading[1].length}>${escapeHtml(heading[2])}</h${heading[1].length}>`;
+        return `<p>${escapeHtml(block).replace(/\r?\n/g, '<br>')}</p>`;
+      }).join('');
+    };
+    let loadedMarkdown = '';
+    const loadNote = async () => {
+      const response = await fetch(`notes-content/${encodeURIComponent(file)}`);
+      if (!response.ok) throw new Error(`Markdown request failed: ${response.status}`);
+      const markdown = await response.text();
+      loadedMarkdown = markdown;
+      const title = markdown.match(/^#\s+(.+)$/m)?.[1]?.replace(/\\([\\`*_{}\[\]()#+.!|>-])/g, '$1') || file.replace(/\.md$/i, '');
+      section.querySelector('h1').textContent = title;
+      const body = markdown.replace(/^#.*\r?\n/, '');
+      if (window.marked) content.innerHTML = window.marked.parse(body);
+      else renderFallback(markdown);
+      document.dispatchEvent(new Event('article-content-ready'));
+    };
     const markedScript = document.createElement('script');
     markedScript.src = 'https://cdn.jsdelivr.net/npm/marked/marked.min.js';
-    markedScript.onload = () => fetch(`notes-content/${encodeURIComponent(file)}`).then((response) => response.ok ? response.text() : Promise.reject()).then((markdown) => {
-      const title = markdown.match(/^#\s+(.+)$/m)?.[1] || file.replace(/\.md$/i, '');
-      section.querySelector('h1').textContent = title;
-      section.querySelector('#note-content').innerHTML = marked.parse(markdown.replace(/^#.*\n/, ''));
-      document.dispatchEvent(new Event('article-content-ready'));
-    }).catch(() => { section.querySelector('#note-content').textContent = '随笔加载失败，请确认 notes-content 目录中存在该文件。'; });
+    markedScript.onload = () => {
+      if (loadedMarkdown) {
+        content.innerHTML = window.marked.parse(loadedMarkdown.replace(/^#.*\r?\n/, ''));
+        document.dispatchEvent(new Event('article-content-ready'));
+      }
+    };
     document.head.append(markedScript);
+    loadNote().catch(() => { content.textContent = '随笔加载失败，请确认 notes-content 目录中存在该文件。'; });
   }
 }
