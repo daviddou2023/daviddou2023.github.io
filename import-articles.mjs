@@ -6,16 +6,17 @@ import { articleDate, articlePage, articleSlug, articleTitle } from './scripts/a
 
 const root = process.cwd();
 const contentDir = join(root, 'content');
+const notesDir = join(root, 'notes-content');
 const imageRoot = join(root, 'assets', 'images');
 const manifestPath = join(root, 'data', 'imported-articles.json');
 const markdownFiles = readdirSync(contentDir).filter((file) => file.toLowerCase().endsWith('.md')).sort();
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const inlineText = (value) => value.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[`*_#>]/g, '').trim();
 const dateLabel = (date) => date || '日期待补充';
-const localizeImages = async (file) => {
-  const path = join(contentDir, file);
+const localizeImages = async (file, sourceDir = contentDir, assetFolder = articleSlug(file), unescapeMarkdown = true) => {
+  const path = join(sourceDir, file);
   let markdown = readFileSync(path, 'utf8');
-  const directory = join(imageRoot, articleSlug(file));
+  const directory = join(imageRoot, assetFolder);
   const imagePattern = /!\[([^\]]*)\]\(([^)]+)\)/g;
   const matches = [...markdown.matchAll(imagePattern)];
   for (const [index, match] of matches.entries()) {
@@ -29,10 +30,10 @@ const localizeImages = async (file) => {
     const extension = /\.(png|jpe?g|gif|webp|svg)$/.test(remoteExtension) ? remoteExtension : type.includes('jpeg') ? '.jpg' : type.includes('gif') ? '.gif' : type.includes('webp') ? '.webp' : type.includes('svg') ? '.svg' : '.png';
     const imageName = `image-${String(index + 1).padStart(2, '0')}${extension}`;
     writeFileSync(join(directory, imageName), Buffer.from(await response.arrayBuffer()));
-    const replacement = `![${match[1] || '文章配图'}](assets/images/${articleSlug(file)}/${imageName})`;
+    const replacement = `![${match[1] || '文章配图'}](assets/images/${assetFolder}/${imageName})`;
     markdown = markdown.replace(match[0], replacement);
   }
-  markdown = markdown.replace(/\\([\\`*_{}\[\]()#+.!|>-])/g, '$1');
+  if (unescapeMarkdown) markdown = markdown.replace(/\\([\\`*_{}\[\]()#+.!|>-])/g, '$1');
   if (markdown !== readFileSync(path, 'utf8')) writeFileSync(path, markdown, 'utf8');
   return markdown;
 };
@@ -49,6 +50,7 @@ const makePage = (file, title, date) => {
 const generatedPages = markdownFiles.filter((file) => existsSync(join(root, articlePage(file))));
 const oldManifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
 const knownHashes = oldManifest.articles || Object.fromEntries((oldManifest.files || generatedPages).map((file) => [file, createHash('sha256').update(readFileSync(join(contentDir, file))).digest('hex')]));
+const knownNoteHashes = oldManifest.notes || {};
 for (const file of generatedPages) knownHashes[file] ||= createHash('sha256').update(readFileSync(join(contentDir, file))).digest('hex');
 const articles = [];
 const importedNow = [];
@@ -79,6 +81,20 @@ for (const file of markdownFiles) {
   articles.push({ file, title, date, excerpt, page });
 }
 
+const noteHashes = {};
+if (existsSync(notesDir)) {
+  for (const file of readdirSync(notesDir).filter((name) => name.toLowerCase().endsWith('.md')).sort()) {
+    const source = readFileSync(join(notesDir, file));
+    const sourceHash = createHash('sha256').update(source).digest('hex');
+    if (knownNoteHashes[file] !== sourceHash || /!\[[^\]]*\]\(https?:\/\//i.test(source.toString('utf8'))) {
+      const markdown = await localizeImages(file, notesDir, `notes/${articleSlug(file)}`, false);
+      noteHashes[file] = createHash('sha256').update(markdown).digest('hex');
+    } else {
+      noteHashes[file] = sourceHash;
+    }
+  }
+}
+
 const rows = articles.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.title.localeCompare(b.title, 'zh-CN')).map((article, index) => `<a class="article-row" href="${escapeHtml(article.page)}"><div class="article-index">${String(articles.length - index).padStart(2, '0')}</div><div class="article-content"><p class="article-kicker">TECHNICAL BLOG · ${escapeHtml(dateLabel(article.date))}</p><h2>${escapeHtml(article.title)}</h2><p>${escapeHtml(article.excerpt)}</p></div><span class="arrow">↗</span></a>`).join('\n');
 const blogPath = join(root, 'blog.html');
 let blog = readFileSync(blogPath, 'utf8');
@@ -87,7 +103,7 @@ if (!sectionPattern.test(blog)) throw new Error('blog.html 中找不到 article-
 blog = blog.replace(sectionPattern, `$1\n${rows}\n$2`);
 writeFileSync(blogPath, blog, 'utf8');
 mkdirSync(join(root, 'data'), { recursive: true });
-writeFileSync(manifestPath, JSON.stringify({ articles: currentHashes }, null, 2), 'utf8');
+writeFileSync(manifestPath, JSON.stringify({ articles: currentHashes, notes: noteHashes }, null, 2), 'utf8');
 execFileSync(process.execPath, [join(root, 'scripts', 'build-notes.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [join(root, 'scripts', 'build-contributions.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [join(root, 'scripts', 'build-search-index.mjs')], { stdio: 'inherit' });

@@ -113,6 +113,8 @@ if (new URLSearchParams(location.search).has('note')) {
       content.innerHTML = body.split(/\r?\n\s*\r?\n/).filter(Boolean).map((block) => {
         const heading = block.match(/^(#{2,6})\s+(.+)$/);
         if (heading) return `<h${heading[1].length}>${escapeHtml(heading[2])}</h${heading[1].length}>`;
+        const image = block.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+        if (image) return `<p><img src="${escapeHtml(image[2])}" alt="${escapeHtml(image[1])}"></p>`;
         return `<p>${escapeHtml(block).replace(/\r?\n/g, '<br>')}</p>`;
       }).join('');
     };
