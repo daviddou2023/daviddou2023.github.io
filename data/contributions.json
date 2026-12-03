@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:54:37.812Z",
+  "generatedAt": "2026-12-03T14:22:34.771Z",
   "years": {
     "2026": {
       "days": {
@@ -19,6 +19,7 @@
         "2026-11-01": 2,
         "2026-11-30": 1,
         "2026-12-01": 4,
+        "2026-12-03": 1,
         "2026-11-14": 1,
         "2026-11-17": 1,
         "2026-11-22": 1,
@@ -27,6 +28,22 @@
         "2026-10-31": 1
       },
       "entries": [
+        {
+          "date": "2026-12-03",
+          "submittedAt": "",
+          "title": "后端开发中期项目扩展-long-running-api-demo-261201-261203",
+          "excerpt": "用户提交一个可能耗时较长的任务，API 先在 PostgreSQL 创建任务记录，再把执行工作交给 Celery Worker，立即返回 `task_id`。Worker 执行时更新数据库记录和 Redis 中的临时进度。用户可以通过普通 GET 查询持久状态，也可以通过 SSE 持续观察进度。",
+          "url": "articals/article-2503629b6c.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-01",
+          "submittedAt": "2026-12-01T16:55:36+08:00",
+          "title": "后端开发中期项目扩展-fastapi-celery-261130-261201",
+          "excerpt": "由于项目版本较老，一些依赖更新重构后的项目地址在：https://github.com/daviddou2023/backend_p1",
+          "url": "articals/article-9aab7f5d3d.html",
+          "type": "article"
+        },
         {
           "date": "2026-12-01",
           "submittedAt": "2026-12-01T15:20:56+08:00",
@@ -50,14 +67,6 @@
           "excerpt": "第一次听到向外求是在杨天真的播客里，她提到了她开始修行的其中一个转变是由向外求转变为向内求。也是由于这个契机引发了我的思考。",
           "url": "notes.html?note=%E5%90%91%E5%86%85%E6%B1%82%E4%B8%8E%E5%90%91%E5%A4%96%E6%B1%82-20261118.md",
           "type": "note"
-        },
-        {
-          "date": "2026-12-01",
-          "submittedAt": "",
-          "title": "后端开发中期项目扩展-fastapi-celery-261130-261201",
-          "excerpt": "由于项目版本较老，一些依赖更新重构后的项目地址在：https://github.com/daviddou2023/backend_p1",
-          "url": "articals/article-9aab7f5d3d.html",
-          "type": "article"
         },
         {
           "date": "2026-11-30",
