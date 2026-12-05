@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:22:34.771Z",
+  "generatedAt": "2026-12-05T08:00:49.060Z",
   "years": {
     "2026": {
       "days": {
@@ -25,12 +25,21 @@
         "2026-11-22": 1,
         "2026-11-23": 1,
         "2026-10-25": 1,
-        "2026-10-31": 1
+        "2026-10-31": 1,
+        "2026-12-05": 1
       },
       "entries": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-05",
           "submittedAt": "",
+          "title": "阶段一：先固定后端契约-261205",
+          "excerpt": "- 前端：负责与用户交互，发起请求。它不直接调用 Worker，而是把请求发给网关。",
+          "url": "articals/article-2939106d84.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-03",
+          "submittedAt": "2026-12-03T22:22:55+08:00",
           "title": "后端开发中期项目扩展-long-running-api-demo-261201-261203",
           "excerpt": "用户提交一个可能耗时较长的任务，API 先在 PostgreSQL 创建任务记录，再把执行工作交给 Celery Worker，立即返回 `task_id`。Worker 执行时更新数据库记录和 Redis 中的临时进度。用户可以通过普通 GET 查询持久状态，也可以通过 SSE 持续观察进度。",
           "url": "articals/article-2503629b6c.html",
