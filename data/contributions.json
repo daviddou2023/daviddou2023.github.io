@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:00:49.060Z",
+  "generatedAt": "2026-12-06T16:00:50.981Z",
   "years": {
     "2026": {
       "days": {
@@ -26,12 +26,21 @@
         "2026-11-23": 1,
         "2026-10-25": 1,
         "2026-10-31": 1,
-        "2026-12-05": 1
+        "2026-12-05": 1,
+        "2026-12-07": 1
       },
       "entries": [
         {
-          "date": "2026-12-05",
+          "date": "2026-12-07",
           "submittedAt": "",
+          "title": "阶段二：搭建 FastAPI 应用层-261206",
+          "excerpt": "阶段二负责把阶段一的pydantic模型接入 FastAPI，形成一个可以访问的HTTP应用层，这个阶段数据不入库，暂不接入 PostgreSQL、Redis、Celery、JWT和真实的agent worker。",
+          "url": "articals/article-52e13b037c.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-05",
+          "submittedAt": "2026-12-05T16:01:15+08:00",
           "title": "阶段一：先固定后端契约-261205",
           "excerpt": "- 前端：负责与用户交互，发起请求。它不直接调用 Worker，而是把请求发给网关。",
           "url": "articals/article-2939106d84.html",
