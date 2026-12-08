@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:00:50.981Z",
+  "generatedAt": "2026-12-08T11:53:27.086Z",
   "years": {
     "2026": {
       "days": {
@@ -27,12 +27,21 @@
         "2026-10-25": 1,
         "2026-10-31": 1,
         "2026-12-05": 1,
+        "2026-12-08": 1,
         "2026-12-07": 1
       },
       "entries": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "submittedAt": "",
+          "title": "阶段三：实现数据库和任务持久化-261208",
+          "excerpt": "阶段二的任务与事件都保存在`MemoryTaskStore`的python字典中，网关路由通过依赖注入获取它。阶段三的核心任务是把内存仓储替换为 PostgreSQL仓储，并让现有API在服务重启后仍能查到任务（持久化）",
+          "url": "articals/article-c9d47d93d1.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-07",
+          "submittedAt": "2026-12-07T00:01:16+08:00",
           "title": "阶段二：搭建 FastAPI 应用层-261206",
           "excerpt": "阶段二负责把阶段一的pydantic模型接入 FastAPI，形成一个可以访问的HTTP应用层，这个阶段数据不入库，暂不接入 PostgreSQL、Redis、Celery、JWT和真实的agent worker。",
           "url": "articals/article-52e13b037c.html",

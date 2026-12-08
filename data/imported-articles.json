@@ -37,6 +37,7 @@
     "网络与通信（261015）.md": "9f1cf180399eb4399914a4cfb5558b6ae39189ab4c4d6e3323011b67f0c1117b",
     "越狱攻击-Jailbreak（261109）.md": "eed2efe74d2715fd69dcee50632042c2310f103de7b2860d71f03dcf794f8895",
     "阶段一：先固定后端契约-261205.md": "e661240ad311aac18b02461f3d5eeb92dff917f27767d8f62f9f4fe0ddb6c49c",
+    "阶段三：实现数据库和任务持久化-261208.md": "62a3a94bc9ef332e6bbf36afa28a342904fecaccd7813bbe99517717d7d9e81c",
     "阶段二：搭建 FastAPI 应用层-261206.md": "06decc6ba4344449c8f8d28fd9e2b88d5c431a0fe4d399da79493a9e6c8a14c7"
   },
   "notes": {
