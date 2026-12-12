@@ -40,6 +40,7 @@
     "阶段一：先固定后端契约-261205.md": "e661240ad311aac18b02461f3d5eeb92dff917f27767d8f62f9f4fe0ddb6c49c",
     "阶段三：实现数据库和任务持久化-261208.md": "62a3a94bc9ef332e6bbf36afa28a342904fecaccd7813bbe99517717d7d9e81c",
     "阶段二：搭建 FastAPI 应用层-261206.md": "06decc6ba4344449c8f8d28fd9e2b88d5c431a0fe4d399da79493a9e6c8a14c7",
+    "阶段五：实现幂等提交和Celery投递-261212.md": "404e82cd867551b0c26d4b0f640f0e275ecdbdfffc213a62d09b74e3487e7299",
     "阶段四：实现 JWT 和接口权限-261210.md": "aad8310fadcbd69bc320091b9b17a7ad48be4d5e99c84691ff03cc2e24d04d54"
   },
   "notes": {

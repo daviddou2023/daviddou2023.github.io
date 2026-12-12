@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:30:26.196Z",
+  "generatedAt": "2026-12-12T01:57:39.141Z",
   "years": {
     "2026": {
       "days": {
@@ -29,23 +29,32 @@
         "2026-10-31": 1,
         "2026-12-05": 1,
         "2026-12-08": 1,
-        "2026-12-07": 1
+        "2026-12-07": 1,
+        "2026-12-12": 1
       },
       "entries": [
+        {
+          "date": "2026-12-12",
+          "submittedAt": "",
+          "title": "阶段五：实现幂等提交和Celery投递-261212",
+          "excerpt": "阶段五要实现的是同一次提交即使被重复发送，也只创建一个业务任务，任务通过celery交给 worker 执行，HTTP请求不等待 agent 完成。",
+          "url": "articals/article-fca18111a4.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-10",
+          "submittedAt": "2026-12-10T19:31:07+08:00",
+          "title": "DevOps and CI/CD-261210",
+          "excerpt": "DevOps 是一套将软件开发（Dev）和 IT 运维（Ops）相结合的实践体系。其目标是缩短系统开发生命周期，并以高质量的软件提供持续交付。",
+          "url": "articals/article-958da526c6.html",
+          "type": "article"
+        },
         {
           "date": "2026-12-10",
           "submittedAt": "2026-12-10T10:57:16+08:00",
           "title": "阶段四：实现 JWT 和接口权限-261210",
           "excerpt": "阶段四需要解决两个具体问题：请求来自谁和这个人能不能（有无权限）操作指定任务。",
           "url": "articals/article-3bf5f26a58.html",
-          "type": "article"
-        },
-        {
-          "date": "2026-12-10",
-          "submittedAt": "",
-          "title": "DevOps and CI/CD-261210",
-          "excerpt": "DevOps 是一套将软件开发（Dev）和 IT 运维（Ops）相结合的实践体系。其目标是缩短系统开发生命周期，并以高质量的软件提供持续交付。",
-          "url": "articals/article-958da526c6.html",
           "type": "article"
         },
         {
