@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:49:27.021Z",
+  "generatedAt": "2026-12-16T10:13:24.557Z",
   "years": {
     "2026": {
       "days": {
@@ -28,25 +28,34 @@
         "2026-10-25": 1,
         "2026-10-31": 1,
         "2026-12-05": 1,
+        "2026-12-16": 1,
         "2026-12-08": 1,
         "2026-12-07": 1,
         "2026-12-12": 2
       },
       "entries": [
         {
+          "date": "2026-12-16",
+          "submittedAt": "",
+          "title": "阶段七：实现纠偏、重跑和经验沉淀-261216",
+          "excerpt": "阶段七的目标是打通以下闭环：",
+          "url": "articals/article-80ce84cfbf.html",
+          "type": "article"
+        },
+        {
+          "date": "2026-12-12",
+          "submittedAt": "2026-12-12T23:50:22+08:00",
+          "title": "阶段六：实现Redis进度和SSE-261212",
+          "excerpt": "阶段六要把当前读取内存中的已有事件，改成从redis持续读取任务进度，通过SSE推给当前任务的所有者。",
+          "url": "articals/article-3ea2be3765.html",
+          "type": "article"
+        },
+        {
           "date": "2026-12-12",
           "submittedAt": "2026-12-12T10:03:31+08:00",
           "title": "阶段五：实现幂等提交和Celery投递-261212",
           "excerpt": "阶段五要实现的是同一次提交即使被重复发送，也只创建一个业务任务，任务通过celery交给 worker 执行，HTTP请求不等待 agent 完成。",
           "url": "articals/article-fca18111a4.html",
-          "type": "article"
-        },
-        {
-          "date": "2026-12-12",
-          "submittedAt": "",
-          "title": "阶段六：实现Redis进度和SSE-261212",
-          "excerpt": "阶段六要把当前读取内存中的已有事件，改成从redis持续读取任务进度，通过SSE推给当前任务的所有者。",
-          "url": "articals/article-3ea2be3765.html",
           "type": "article"
         },
         {
