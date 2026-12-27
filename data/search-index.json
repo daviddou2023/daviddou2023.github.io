@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:53:12.754Z",
+  "generatedAt": "2026-12-27T06:59:18.966Z",
   "entries": [
     {
       "title": "二、AI Agents Engineering（260817）",
@@ -210,6 +210,13 @@
       "url": "articals/article-198e180083.html",
       "source": "content/操作系统图解学习——第一章-261222.md",
       "text": "操作系统图解学习——第一章-261222 os-visualized.vercel.app 第一章：基础 Image 1.1 什么是操作系统 Image Image Image Image Image 1.2 计算机内部 Image Image Image Image Image Image --- 1.3 中断 Image Image Image Image Image Image 1.4 从开机到登录 Image Image Image Image Image 1.5 用户态与内核态 Image Image Image Image Image 1.6 系统调用 Image Image Image Image Image Image 1.7 操作系统服务 Image Image Image Image Image 从程序的角度看，操作系统就是它提供的服务。从你的角度看，它是界面和随附的程序。内核位于它们所有之下。 1.8 内核设计 Image Image Image Image Image Image"
+    },
+    {
+      "title": "操作系统图解学习——第三章-261227",
+      "type": "article",
+      "url": "articals/article-47cdd2d680.html",
+      "source": "content/操作系统图解学习——第三章-261227.md",
+      "text": "操作系统图解学习——第三章-261227 第三章：CPU调度 3.1 调度基础 Image Image Image Image Image Image 3.3 轮转与优先级 Image Image Image Image Image Image --- 3.4 多级反馈队列 Image Image Image Image Image Image Image Image --- 3.5 多核与实时调度 Image Image Image Image Image Image"
     },
     {
       "title": "操作系统图解学习——第二章-261223",
