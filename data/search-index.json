@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:59:18.966Z",
+  "generatedAt": "2026-12-29T06:36:54.770Z",
   "entries": [
     {
       "title": "二、AI Agents Engineering（260817）",
@@ -224,6 +224,13 @@
       "url": "articals/article-a8a9264514.html",
       "source": "content/操作系统图解学习——第二章-261223.md",
       "text": "操作系统图解学习——第二章-261223 第二章 进程与线程 2.1 什么是进程 Image Image Image Image Image Image 2.2 进程状态与PCB Image Image Image Image Image Image 2.3 上下文切换 Image Image Image Image Image 2.4 创建与结束进程 Image Image Image Image Image Image 2.5 进程间通信 Image Image Image Image Image Image 2.6 线程与进程 Image Image Image Image Image Image 2.7 用户线程与内核线程 Image Image Image Image Image 2.8 多核与线程池 Image Image Image Image Image Image"
+    },
+    {
+      "title": "操作系统图解学习——第四章-261229",
+      "type": "article",
+      "url": "articals/article-3c137e0ce3.html",
+      "source": "content/操作系统图解学习——第四章-261229.md",
+      "text": "操作系统图解学习——第四章-261229 第四章：并发 4.1 竞态条件 Image Image Image Image Image Image 4.5 经典同步问题 Image Image Image Image Image Image Image --- 4.6 死锁如何发生 Image Image Image Image Image Image --- 4.7 预防与避免 Image Image Image Image Image Image --- 4.8 检测与恢复 Image Image Image Image Image Image"
     },
     {
       "title": "爬虫之懒加载（20260722）",
